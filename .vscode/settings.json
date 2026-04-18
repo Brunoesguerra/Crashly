@@ -1,0 +1,20 @@
+{
+  "java.jdt.ls.java.home": "C:\\Program Files\\Java\\jdk-25",
+  "java.import.gradle.java.home": "C:\\Program Files\\Java\\jdk-25",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-25",
+      "path": "C:\\Program Files\\Java\\jdk-25",
+      "default": true
+    }
+  ],
+  "liveServer.settings.ignoreFiles": [
+    "**/.vscode/**",
+    "**/.git/**",
+    "**/__pycache__/**",
+    "**/*.pyc",
+    "**/segurobot.db",
+    "**/uploads/**",
+    "**/~/**"
+  ]
+}

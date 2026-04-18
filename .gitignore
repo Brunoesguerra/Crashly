@@ -1,0 +1,8 @@
+.env
+firebase-auth.json
+__pycache__/
+.venv/
+venv/
+*.db
+.protohk_data/
+.gitigore

@@ -1,0 +1,17 @@
+{
+  "appId": "com.protohk.app",
+  "appName": "Proto HK",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "PushNotifications": {
+      "presentationOptions": [
+        "badge",
+        "sound",
+        "alert"
+      ]
+    }
+  }
+}

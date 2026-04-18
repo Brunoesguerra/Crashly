@@ -1,0 +1,21 @@
+{
+  "name": "protohk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proto HK - app de seguros automotrices con deteccion automatica de choques",
+  "scripts": {
+    "cap:init": "npx cap init \"Proto HK\" com.protohk.app --web-dir www",
+    "cap:add:android": "npx cap add android",
+    "cap:sync": "npx cap sync",
+    "sync:web": "powershell -ExecutionPolicy Bypass -File scripts/sync-web.ps1"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.3.1",
+    "@capacitor/camera": "^8.1.0",
+    "@capacitor/cli": "^8.3.1",
+    "@capacitor/core": "^8.3.1",
+    "@capacitor/geolocation": "^8.2.0",
+    "@capacitor/motion": "^8.0.0",
+    "@capacitor/push-notifications": "^8.0.3"
+  }
+}

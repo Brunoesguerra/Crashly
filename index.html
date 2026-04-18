@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proto HK | Chat</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    if (!localStorage.getItem("protohk_token")) {
+      window.location.replace("Login.html");
+    }
+  </script>
+</head>
+<body>
+  <button id="emergency-btn" class="emergency-fab" type="button">E</button>
+
+  <div id="logout-modal" class="hidden">
+    <div class="modal-box">
+      <h2>Cerrar sesión</h2>
+      <p>¿Estas seguro de que deseas salir de Proto HK?</p>
+      <button type="button" onclick="cerrarModalLogout()">Cancelar</button>
+      <button type="button" class="primary" onclick="confirmarLogout()">Cerrar sesión</button>
+    </div>
+  </div>
+
+  <div id="emergency-modal" class="hidden">
+    <div class="modal-box">
+      <h2>Posible accidente detectado</h2>
+      <p>¿Estás bien?</p>
+      <p id="countdown">60</p>
+      <button type="button" onclick="confirmarEstoyBien()">Estoy bien</button>
+      <button type="button" class="primary" onclick="enviarAyuda()">Enviar ayuda</button>
+    </div>
+  </div>
+
+  <main class="chat-app">
+    <header class="chat-header">
+      <div class="brand-mark">
+        <img src="img/LogoFinal.jpg" alt="Proto HK">
+      </div>
+      <div class="header-copy">
+        <p class="eyebrow">Crashly</p>
+        <h1>Asistente de seguros</h1>
+        <p>Chat único para siniestros, cotizaciones y consultas</p>
+      </div>
+      <div class="header-actions">
+        <button class="header-chip" type="button">Activo</button>
+        <button class="header-chip logout-btn" type="button" onclick="mostrarModalLogout()">Salir</button>
+      </div>
+    </header>
+
+    <section class="chat-stage">
+      <div class="chat-thread" id="chat-thread">
+        <div class="date-separator">Hoy</div>
+        <article class="message bot">
+          <strong>Crashly</strong>
+          <p>Hola. Soy tu asistente virtual. Puedo ayudarte con pólizas, siniestros, fotos y cotizaciones. ¿Qué necesitas hoy?</p>
+          <div class="meta-line"><span>Ahora</span></div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="composer">
+      <div class="composer-box">
+        <button class="icon-btn" id="attach-btn" aria-label="Adjuntar foto" type="button">+</button>
+        <input id="message-input" type="text" placeholder="Escribe tu mensaje">
+        <button class="send-btn" id="send-btn" aria-label="Enviar mensaje" type="button">></button>
+      </div>
+      <p class="composer-note">Si detectas un choque, mantén presionado el botón de emergencia.</p>
+    </footer>
+  </main>
+
+  <script type="module" src="Script.js"></script>
+</body>
+</html>
